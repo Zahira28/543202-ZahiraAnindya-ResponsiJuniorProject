@@ -1,0 +1,10 @@
+C:\Users\Zahira Anindya\source\repos\senpro\senpro\bin\Debug\senpro.exe.config
+C:\Users\Zahira Anindya\source\repos\senpro\senpro\bin\Debug\senpro.exe
+C:\Users\Zahira Anindya\source\repos\senpro\senpro\bin\Debug\senpro.pdb
+C:\Users\Zahira Anindya\source\repos\senpro\senpro\obj\Debug\senpro.csproj.AssemblyReference.cache
+C:\Users\Zahira Anindya\source\repos\senpro\senpro\obj\Debug\senpro.Form1.resources
+C:\Users\Zahira Anindya\source\repos\senpro\senpro\obj\Debug\senpro.Properties.Resources.resources
+C:\Users\Zahira Anindya\source\repos\senpro\senpro\obj\Debug\senpro.csproj.GenerateResource.cache
+C:\Users\Zahira Anindya\source\repos\senpro\senpro\obj\Debug\senpro.csproj.CoreCompileInputs.cache
+C:\Users\Zahira Anindya\source\repos\senpro\senpro\obj\Debug\senpro.exe
+C:\Users\Zahira Anindya\source\repos\senpro\senpro\obj\Debug\senpro.pdb
